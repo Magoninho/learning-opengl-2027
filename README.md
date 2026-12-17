@@ -15,10 +15,11 @@ Enough talking, let's get to work!
 ---
 
 ## Dependencies
-Install glad on the include directory
+Install glad on the system's include directory and mv the glad.c file to the project's root
 
 ```bash
 sudo cp -R ./glad/include/* /usr/include
+mv ./glad/src/glad.c .
 ```
 
 or download another version of glad from [here](https://glad.dav1d.de/)
