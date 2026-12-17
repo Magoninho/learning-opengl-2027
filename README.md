@@ -14,6 +14,15 @@ Enough talking, let's get to work!
 
 ---
 
+## Dependencies
+Install glad on the include directory
+
+```bash
+sudo cp -R ./glad/include/* /usr/include
+```
+
+or download another version of glad from [here](https://glad.dav1d.de/)
+
 ## To build the project
 
 ```
